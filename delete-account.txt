@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حذف الحساب — أبو كيان كلاسيك كنترول</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; background:#0B1220; color:#E2E8F0;
+         font-family: Tahoma, "Segoe UI", Arial, sans-serif; line-height:1.9; }
+  .wrap { max-width: 760px; margin:0 auto; padding: 32px 22px 80px; }
+  header { border-bottom:2px solid #DC2626; padding-bottom:18px; margin-bottom:28px; }
+  h1 { color:#F87171; font-size:26px; margin:0 0 8px; }
+  .sub { color:#94A3B8; font-size:13px; margin:0; }
+  h2 { color:#60A5FA; font-size:19px; margin:34px 0 10px;
+       border-inline-start:4px solid #60A5FA; padding-inline-start:12px; }
+  p, li { font-size:15px; color:#CBD5E1; }
+  ol { padding-inline-start:22px; }
+  li { margin-bottom:11px; }
+  table { width:100%; border-collapse:collapse; margin:16px 0; font-size:14px; }
+  th { background:#1E293B; color:#D4AF37; padding:10px 12px; text-align:start;
+       border:1px solid #334155; }
+  td { padding:9px 12px; border:1px solid #334155; color:#CBD5E1; vertical-align:top; }
+  .box { background:#111C33; border:1px solid #1E3A5F; border-radius:12px;
+         padding:16px 18px; margin:18px 0; }
+  .danger { background:#2A1215; border-color:#7F1D1D; }
+  .ok { background:#0F2419; border-color:#065F46; }
+  .step { display:flex; gap:12px; margin-bottom:14px; }
+  .num { flex-shrink:0; width:30px; height:30px; border-radius:50%;
+         background:#1E3A5F; color:#60A5FA; font-weight:bold;
+         display:flex; align-items:center; justify-content:center; font-size:14px; }
+  a { color:#60A5FA; text-decoration:none; border-bottom:1px dotted #60A5FA; }
+  code { background:#1E293B; color:#FBBF24; padding:2px 7px; border-radius:5px;
+         font-size:13px; }
+  footer { margin-top:50px; padding-top:20px; border-top:1px solid #1E293B;
+           color:#64748B; font-size:13px; text-align:center; }
+  .btn { display:inline-block; background:#DC2626; color:#fff; padding:11px 24px;
+         border-radius:12px; font-weight:bold; text-decoration:none; border:none;
+         margin-top:8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>طلب حذف الحساب والبيانات</h1>
+  <p class="sub">تطبيق «أبو كيان كلاسيك كنترول» — AboKayan Classic Control<br>
+  آخر تحديث: 21 نوفمبر 2026</p>
+</header>
+
+<div class="box danger">
+<p style="margin:0"><strong>⚠️ الحذف نهائي ولا رجعة فيه.</strong> لا نحتفظ بأي نسخة
+احتياطية بعد الحذف، ولا يمكن استرجاع الحساب أو المشاريع لاحقًا.</p>
+</div>
+
+<h2>الطريقة الأولى — من داخل التطبيق (فوري)</h2>
+<p>هذه الطريقة تُنفّذ الحذف <strong>في الحال</strong> دون انتظار.</p>
+
+<div class="step"><div class="num">١</div>
+<div>افتح التطبيق وسجّل الدخول بحسابك.</div></div>
+
+<div class="step"><div class="num">٢</div>
+<div>اذهب إلى <strong>«إعدادات الحساب»</strong>.</div></div>
+
+<div class="step"><div class="num">٣</div>
+<div>انزل إلى أسفل النافذة واضغط <strong>«حذف الحساب نهائيًا»</strong>
+    (زر أحمر تحت «تغيير كلمة المرور»).</div></div>
+
+<div class="step"><div class="num">٤</div>
+<div>تظهر نافذة تحذير تسرد ما سيُحذف — اضغط <strong>«نعم، احذف»</strong>.</div></div>
+
+<div class="step"><div class="num">٥</div>
+<div>يصل رمز تحقق إلى بريدك الإلكتروني. اكتبه أو الصقه في الحقل،
+    ثم اضغط <strong>«تأكيد الحذف»</strong>.</div></div>
+
+<div class="step"><div class="num">٦</div>
+<div>تظهر رسالة «تم حذف حسابك نهائيًا»، ويعود التطبيق إلى شاشة الدخول.</div></div>
+
+<h2>الطريقة الثانية — بالبريد الإلكتروني</h2>
+<p>إن لم تستطع الدخول إلى التطبيق (نسيت كلمة المرور مثلًا)، أرسل بريدًا من
+<strong>نفس البريد المُسجَّل في الحساب</strong>:</p>
+
+<div class="box">
+<p style="margin:0 0 8px"><strong>إلى:</strong>
+<a href="mailto:ahmid200000@gmail.com">ahmid200000@gmail.com</a><br>
+<strong>الموضوع:</strong> طلب حذف حساب — أبو كيان<br>
+<strong>النص:</strong> «أطلب حذف حسابي وكل بياناتي في تطبيق أبو كيان كلاسيك كنترول»
++ البريد المُسجَّل في الحساب.</p>
+<a class="btn" href="mailto:ahmid200000@gmail.com?subject=طلب%20حذف%20حساب%20—%20أبو%20كيان&body=أطلب%20حذف%20حسابي%20وكل%20بياناتي%20في%20تطبيق%20أبو%20كيان%20كلاسيك%20كنترول.%0A%0Aالبريد%20المُسجَّل%20في%20الحساب%3A%20">إرسال طلب الحذف</a>
+</div>
+
+<p><strong>مدة التنفيذ:</strong> خلال <strong>٧ أيام عمل</strong> كحد أقصى من استلام
+الطلب، وستصلك رسالة تأكيد عند إتمام الحذف.</p>
+
+<h2>ما البيانات التي تُحذف؟</h2>
+<table>
+<tr><th style="width:36%">البيانات</th><th>مصيرها</th></tr>
+<tr><td>حساب الدخول (البريد وكلمة المرور المشفَّرة)</td><td>تُحذف نهائيًا</td></tr>
+<tr><td>الملف الشخصي (الاسم · الهاتف · المدينة · الدولة · تاريخ الميلاد · المهنة)</td><td>يُحذف نهائيًا</td></tr>
+<tr><td>رقم العضوية</td><td>يُلغى نهائيًا ولا يُعاد استخدامه</td></tr>
+<tr><td>المشاريع والمخططات المحفوظة سحابيًا</td><td>تُحذف نهائيًا</td></tr>
+<tr><td>الصورة الشخصية</td><td>محفوظة على جهازك فقط — وتُحذف بحذف التطبيق</td></tr>
+<tr><td>رموز التحقق المعلّقة</td><td>تُحذف نهائيًا</td></tr>
+<tr><td>سجلّات إرسال البريد التقنية</td><td>تبقى <strong>مجهولة الهوية</strong> لأغراض الأمان (لا تحتوي اسمك)</td></tr>
+</table>
+
+<h2>ما البيانات التي لا نحذفها؟</h2>
+<p>لا يوجد. كل ما يمكن ربطه بك يُحذف. تبقى فقط سجلّات تقنية مجهولة الهوية (حالة
+إرسال البريد وأخطاء الخادم) لا تتيح التعرف عليك.</p>
+
+<div class="box ok">
+<p style="margin:0"><strong>هل تريد معرفة المزيد؟</strong><br>
+راجع <a href="./">سياسة الخصوصية الكاملة</a>، أو راسلنا على
+<a href="mailto:ahmid200000@gmail.com">ahmid200000@gmail.com</a>.</p>
+</div>
+
+<footer>
+  أبو كيان كلاسيك كنترول · AboKayan Classic Control<br>
+  صفحة حذف الحساب — 21 نوفمبر 2026
+</footer>
+
+</div>
+</body>
+</html>
